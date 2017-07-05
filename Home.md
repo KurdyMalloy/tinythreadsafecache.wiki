@@ -8,4 +8,4 @@ I did not bother making it a library since it is only a class; the sources conta
 
 In most of the projects that I use this class, I derive the class as a singleton so I can access my cache from anywhere. Initially I had made the class a singleton however, I realized that it might not fit every person's needs so I left it out of the class implementation.
 
-There is an example of how to derive it as a singleton in the Documentation page : Documentation.
+There is an example of how to derive it as a singleton in the Documentation page : [Documentation](https://github.com/KurdyMalloy/tinythreadsafecache/wiki/Documentation).
